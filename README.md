@@ -109,7 +109,6 @@ A real-time multiplayer chess application.
 
 ### 5. Binance Futures Testnet Trading Bot
 
-An automated trading bot built using the Binance Futures Testnet API.
 
 
 
