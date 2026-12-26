@@ -113,10 +113,7 @@ An automated trading bot built using the Binance Futures Testnet API.
 
 **Tech:** Python · REST API · CLI
 
-- Automated interaction with the testnet trading API.
-- Programmatic trading operations.
 
----
 
 ## 📊 GitHub Analytics
 
