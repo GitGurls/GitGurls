@@ -107,8 +107,6 @@ A real-time multiplayer chess application.
 - Live multiplayer game state synchronization.
 - Real-time communication between players.
 
-### 5. Binance Futures Testnet Trading Bot
-
 
 
 
