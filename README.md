@@ -111,7 +111,7 @@ A real-time multiplayer chess application.
 
 An automated trading bot built using the Binance Futures Testnet API.
 
-**Tech:** Python · REST API · CLI
+
 
 
 
