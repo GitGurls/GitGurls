@@ -1,11 +1,12 @@
- 
 <div align="center">
 
-# Hi, I'm Soni Gupta 👋
+<!-- Animated Waving Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=200&section=header&text=Soni%20Gupta&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20|%20Frontend-Focused%20Engineer&descAlignY=60&descSize=18" width="100%" />
 
-### Full Stack Developer | Frontend-Focused Engineer
-
-Building scalable web applications, intuitive interfaces, and real-world products.
+<!-- Animated Typing SVG -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Building+scalable+web+applications+%F0%9F%9A%80;Crafting+intuitive+%26+fast+user+interfaces+%E2%9C%A8;Exploring+System+Design+%26+Distributed+Systems+%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
+</a>
 
 <br/>
 
@@ -19,105 +20,100 @@ Building scalable web applications, intuitive interfaces, and real-world product
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=GitGurls&style=flat-square&color=blueviolet" alt="Profile Views" />
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=GitGurls&style=flat-square&color=bf91f3" alt="Profile Views" />
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 👩‍💻 About Me
 
-I'm a 3rd-year Computer Science Engineering student at **KMCLU, Lucknow**, passionate about building products that solve real-world problems.
+I'm a 3rd-year Computer Science Engineering student at **KMCLU, Lucknow**, passionate about building scalable products that solve real-world problems.
 
-- 🎓 B.Tech CSE | CGPA: **9.08/10**
-- 💻 Frontend Developer at **OpennMind**
-- 🚀 Technical Lead at **Zero's Arena**
-- 📈 Helped scale a platform to **1,300+ users and 50+ teams**
-- ⚡ Experienced in building full-stack applications with React, Node.js, and modern web technologies.
-- 🌱 Currently exploring **System Design, Scalable Architectures, Redis, Caching, Message Queues, and WebSockets**.
+- 🎓 **Education:** B.Tech CSE | CGPA: **9.08/10**
+- 💻 **Work:** Frontend Developer at **OpennMind**
+- 🚀 **Leadership:** Technical Lead at **Zero's Arena**
+- 📈 **Impact:** Helped scale a platform to **1,300+ users and 50+ teams**
+- ⚡ **Core Focus:** Full-stack applications with React, Node.js, TypeScript, and real-time systems
+- 🌱 **Currently Exploring:** System Design, Scalable Architectures, Redis, Caching, Message Queues & WebSockets
 
-I enjoy understanding how systems work behind the scenes, solving engineering problems, and turning ideas into working products.
+> I enjoy understanding how systems work behind the scenes, solving engineering problems, and turning ideas into working products.
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🛠️ Tech Stack
 
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css" />
-</p>
+<div align="center">
 
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux" />
-</p>
+| Category | Technologies |
+| :---: | :---: |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&perline=6" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux&perline=6" /> |
+| **Backend & DB** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,prisma&perline=6" /> |
+| **Tools & Infra** | <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,postman&perline=6" /> |
 
-### Backend Development & Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,prisma" />
-</p>
+</div>
 
-### Tools & Infrastructure
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,postman" />
-</p>
-
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🚀 Featured Projects
 
-### 1. DevBoard — Real-Time Project Management Platform
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📋 DevBoard — Project Management</h3>
+      <p>A production-oriented real-time project management platform inspired by Linear and Jira.</p>
+      <p><b>Tech:</b> React · TypeScript · Node.js · Express · PostgreSQL · WebSockets · JWT</p>
+      <ul>
+        <li>Real-time collaboration & live updates</li>
+        <li>Secure auth with rotating refresh tokens</li>
+        <li>S3-compatible file uploads & Sentry monitoring</li>
+        <li><b>42-test</b> automated test suite</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Multiplayer 2D Metaverse</h3>
+      <p>A real-time multiplayer virtual world inspired by Gather Town.</p>
+      <p><b>Tech:</b> Turborepo · Redis Pub/Sub · WebSockets · Neon PostgreSQL · Prisma</p>
+      <ul>
+        <li>Real-time player movement & synchronization</li>
+        <li>Fixed Redis subscription leaks & race conditions</li>
+        <li>Optimized redundant database queries</li>
+        <li><b>18-test</b> Vitest suite</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 Zerodha-Style Trading Exchange</h3>
+      <p>A backend-focused trading engine implementing core exchange mechanics.</p>
+      <p><b>Tech:</b> Node.js · TypeScript</p>
+      <ul>
+        <li>Built a custom OrderBook engine</li>
+        <li>Supports limit and market order matching</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>♟️ Chess.com Multiplayer Clone</h3>
+      <p>A real-time multiplayer chess application built for low-latency play.</p>
+      <p><b>Tech:</b> Turborepo · WebSockets</p>
+      <ul>
+        <li>Live multiplayer game state synchronization</li>
+        <li>Real-time bi-directional communication</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-A production-oriented project management application inspired by Linear and Jira.
-
-**Tech:** React · TypeScript · Node.js · Express · PostgreSQL · WebSockets · JWT
-
-- Real-time collaboration and updates.
-- Secure authentication with rotating refresh tokens.
-- S3-compatible file uploads.
-- Error monitoring with Sentry.
-- 42-test automated test suite.
-
-### 2. Multiplayer 2D Metaverse
-
-A real-time multiplayer virtual world inspired by Gather Town.
-
-**Tech:** Turborepo · Redis Pub/Sub · WebSockets · Neon PostgreSQL · Prisma
-
-- Real-time player movement and synchronization.
-- Fixed Redis subscription leaks and race conditions.
-- Optimized redundant database queries.
-- 18-test Vitest suite.
-
-### 3. Zerodha-Style Stock Trading Exchange
-
-A backend-focused trading engine implementing core exchange mechanics.
-
-**Tech:** Node.js · TypeScript
-
-- Implemented an OrderBook engine.
-- Supports limit and market order matching.
-
-### 4. Chess.com Multiplayer Clone
-
-A real-time multiplayer chess application.
-
-**Tech:** Turborepo · WebSockets
-
-- Live multiplayer game state synchronization.
-- Real-time communication between players.
-
-
-
-
-
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=GitGurls&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GitGurls&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
@@ -126,7 +122,7 @@ A real-time multiplayer chess application.
 
 </div>
 
----
+<br/>
 
 ## 🐍 Contribution Activity
 
@@ -136,24 +132,26 @@ A real-time multiplayer chess application.
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🤝 Let's Connect
 
-I'm always interested in collaborating on interesting projects, discussing engineering ideas, and connecting with developers.
+I'm always open to collaborating on interesting projects, discussing engineering ideas, and connecting with fellow developers.
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/soni-gupta-54b075329/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="mailto:starsindo3761@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Drop_a_Message-D14836?style=for-the-badge&logo=gmail" />
+  <img src="https://img.shields.io/badge/Gmail-Drop_a_Message-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
 **Building. Learning. Shipping. Improving. 🚀**
+
+<!-- Animated Waving Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=120&section=footer" width="100%" />
 
 </div>
