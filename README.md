@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Animated Waving Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=200&section=header&text=Soni%20Gupta&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20|%20Frontend-Focused%20Engineer&descAlignY=60&descSize=18" width="100%" />
+<!-- Animated Waving Header with AI & Full Stack -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Soni%20Gupta&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Systems%20Enthusiast&descAlignY=58&descSize=20" width="100%" />
 
-<!-- Animated Typing SVG -->
+<!-- Multi-line Animated Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Building+scalable+web+applications+%F0%9F%9A%80;Crafting+intuitive+%26+fast+user+interfaces+%E2%9C%A8;Exploring+System+Design+%26+Distributed+Systems+%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Full+Stack+Products+%F0%9F%A4%96;Architecting+Scalable+Real-Time+Systems+%E2%9A%A1;Exploring+LLMs%2C+Distributed+Systems+%26+WebSockets+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,26 +20,31 @@
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=GitGurls&style=flat-square&color=bf91f3" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=GitGurls&style=for-the-badge&color=bf91f3" alt="Profile Views" />
 
 </div>
 
+<!-- Animated Neon Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 👩‍💻 About Me
 
-I'm a 3rd-year Computer Science Engineering student at **KMCLU, Lucknow**, passionate about building scalable products that solve real-world problems.
+<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation" />
+
+I'm a 3rd-year Computer Science Engineering student at **KMCLU, Lucknow**, passionate about building **AI-driven, scalable full-stack products** that solve real-world problems.
 
 - 🎓 **Education:** B.Tech CSE | CGPA: **9.08/10**
-- 💻 **Work:** Frontend Developer at **OpennMind**
+- 💻 **Work:** Software Developer at **OpennMind**
 - 🚀 **Leadership:** Technical Lead at **Zero's Arena**
 - 📈 **Impact:** Helped scale a platform to **1,300+ users and 50+ teams**
-- ⚡ **Core Focus:** Full-stack applications with React, Node.js, TypeScript, and real-time systems
-- 🌱 **Currently Exploring:** System Design, Scalable Architectures, Redis, Caching, Message Queues & WebSockets
+- ⚡ **Core Focus:** Full-stack engineering with React, Node.js, TypeScript, real-time systems & AI integrations
+- 🌱 **Currently Exploring:** Generative AI / LLMs, System Design, Scalable Architectures, Redis, Caching, Message Queues & WebSockets
 
-> I enjoy understanding how systems work behind the scenes, solving engineering problems, and turning ideas into working products.
+> I enjoy understanding how systems work behind the scenes, solving hard engineering problems, and turning ideas into production-ready products.
+
+<br clear="right"/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -118,7 +123,12 @@ I'm a 3rd-year Computer Science Engineering student at **KMCLU, Lucknow**, passi
 
 <br/><br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=GitGurls&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=GitGurls&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<!-- Animated Activity Graph -->
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=GitGurls&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
@@ -136,9 +146,11 @@ I'm a 3rd-year Computer Science Engineering student at **KMCLU, Lucknow**, passi
 
 ## 🤝 Let's Connect
 
-I'm always open to collaborating on interesting projects, discussing engineering ideas, and connecting with fellow developers.
-
 <div align="center">
+
+I'm always open to collaborating on interesting projects, discussing **AI & System Design**, and connecting with fellow developers.
+
+<br/>
 
 <a href="https://www.linkedin.com/in/soni-gupta-54b075329/">
   <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -149,9 +161,9 @@ I'm always open to collaborating on interesting projects, discussing engineering
 
 <br/><br/>
 
-**Building. Learning. Shipping. Improving. 🚀**
+**Building. Learning. Shipping. Scaling. 🚀**
 
 <!-- Animated Waving Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer" width="100%" />
 
 </div>
